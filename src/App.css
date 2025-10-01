@@ -1,0 +1,9 @@
+.mainImage {
+    /* width: 50%;
+    height: auto; */
+
+    width: 129px;
+    height: 200px;
+
+    border: 2px solid red;
+}
