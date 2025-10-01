@@ -62,12 +62,12 @@ function ContactPhone({ phone }) {
 
 const friends = [
   {
-    key: 1,
+    id: 1,
     name: "Road Runner",
     imgUrl: "https://images.brickset.com/sets/large/71030-4.jpg?202104010942",
   },
   {
-    key: 2,
+    id: 2,
     name: "Tweety Bird",
     imgUrl: "https://images.brickset.com/sets/large/71030-5.jpg?202104010942",
   },
@@ -75,10 +75,12 @@ const friends = [
 
 const enemies = [
   {
+    id: 1,
     name: "Wile E. Coyote",
     imgUrl: "https://images.brickset.com/sets/large/71030-3.jpg?202104010942",
   },
   {
+    id: 2,
     name: "Sylvester the Cat",
     imgUrl: "https://images.brickset.com/sets/large/71030-6.jpg?202104010942",
   },
@@ -99,9 +101,6 @@ const contentName = {
 
 function DisplayContent({ section }) {
   const content = contentName[section];
-  // const content = contentName["aboutMe"];
-  console.log(content);
-  // console.log("line 2: " + content.content);
   return (
     <>
       <h2>{content.name}</h2>
@@ -131,17 +130,6 @@ function MyButton2({ count, onClick }) {
     </button>
   );
 }
-
-// function Card({ children }) {
-//   return (
-//     <div className="card">
-//       <div className="card-body">
-//         <h5 className="card-title"></h5>
-//         {children}
-//       </div>
-//     </div>
-//   );
-// }
 
 // ===== Main App =====
 export default function App() {

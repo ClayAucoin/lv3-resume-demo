@@ -13,19 +13,19 @@ function Card({ children }) {
 
 export default function FriendOrEnemy({ title, who }) {
   const listItems = who.map((item) => (
-    <div className="col-3">
-      <ImgDisplay id={item.id} name={item.name} img={item.imgUrl} />
-      <br />
-      {item.name}
+    <div className="col-3" key={item.id}>
+      <Card>
+        <ImgDisplay name={item.name} img={item.imgUrl} />
+        <br />
+        {item.name}
+      </Card>
     </div>
   ));
 
   return (
     <>
-      <Card>
-        <h3>{title}</h3>
-        <div className="row">{listItems}</div>
-      </Card>
+      <h3>{title}</h3>
+      <div className="row">{listItems}</div>
     </>
   );
 }
